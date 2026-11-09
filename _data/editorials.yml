@@ -1,5 +1,13 @@
 - year: 2026
   contests:
+    - type: National
+      contents:
+        - title: Scoreboard
+          url: 2026/national/scoreboard.html
+        - title: Problems
+          url: 2026/national/problems.pdf
+        - title: Upsolve
+          url: https://oj.vnoi.info/contest/icpc26_na
     - type: Northern
       contents:
         - title: Scoreboard
